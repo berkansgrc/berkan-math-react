@@ -1,0 +1,27 @@
+{
+  "name": "cursor-web-workspace",
+  "version": "1.0.0",
+  "description": "Matematik eğitim uygulaması workspace",
+  "private": true,
+  "workspaces": [
+    "matematik-egitim"
+  ],
+  "scripts": {
+    "start": "cd matematik-egitim && npm start",
+    "build": "cd matematik-egitim && npm run build",
+    "test": "cd matematik-egitim && npm test",
+    "install:all": "npm install && cd matematik-egitim && npm install",
+    "dev": "cd matematik-egitim && npm start"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lottie-react": "^2.4.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
